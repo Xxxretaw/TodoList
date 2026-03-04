@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4F46E5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7C3AED;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" rx="40" ry="40" fill="url(#grad)"/>
+  <!-- Q1 - 左上，实心 -->
+  <rect x="52" y="52" width="68" height="68" rx="8" fill="white"/>
+  <!-- Q2 - 右上，空心 -->
+  <rect x="136" y="52" width="68" height="68" rx="8" stroke="white" stroke-width="6" fill="none"/>
+  <!-- Q3 - 左下，空心 -->
+  <rect x="52" y="136" width="68" height="68" rx="8" stroke="white" stroke-width="6" fill="none"/>
+  <!-- Q4 - 右下，实心 -->
+  <rect x="136" y="136" width="68" height="68" rx="8" fill="white"/>
+</svg>

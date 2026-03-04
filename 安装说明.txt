@@ -1,0 +1,29 @@
+TodoList 安装说明
+==================
+
+【方式一：便携版（推荐）】
+直接双击运行 TodoList.exe，无需安装
+数据会保存在程序同目录下的 data/ 文件夹中
+
+【方式二：安装版】
+运行 install.bat 进行安装：
+1. 自动复制程序到 %LOCALAPPDATA%\TodoList
+2. 创建桌面快捷方式
+3. 创建开始菜单快捷方式
+
+卸载方法：
+- 便携版：直接删除程序文件夹
+- 安装版：运行 uninstall.bat 或删除 %LOCALAPPDATA%\TodoList
+
+【方式三：制作安装包（高级）】
+如需制作正式的安装程序（.exe）：
+1. 安装 NSIS（Nullsoft Scriptable Install System）
+2. 打开 TodoList_Installer.nsi
+3. 点击"编译脚本"
+4. 生成 TodoList_安装程序.exe
+
+NSIS 下载地址：https://nsis.sourceforge.io/
+
+==================
+快捷键：Alt+T 唤出/隐藏
+==================
